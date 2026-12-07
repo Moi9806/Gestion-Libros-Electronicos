@@ -1,0 +1,23 @@
+[
+  {
+    "id": "LIB-001",
+    "titulo": "Programación Concurrente en Go",
+    "autor": "Alan Donovan",
+    "categoria": "Tecnología",
+    "disponible": true
+  },
+  {
+    "id": "LIB-002",
+    "titulo": "Estructuras de Datos",
+    "autor": "Mark Allen",
+    "categoria": "Inform�tica",
+    "disponible": true
+  },
+  {
+    "id": "LIB-003",
+    "titulo": "100 a�os de Soledad",
+    "autor": "Gabriel Garcia Marquez",
+    "categoria": "Clasicos",
+    "disponible": true
+  }
+]
