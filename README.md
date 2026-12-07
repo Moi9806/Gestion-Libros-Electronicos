@@ -71,13 +71,14 @@ Se incorporarán principios de programación funcional mediante:
 
 # Estructura general del sistema
 
-El proyecto se organizará en módulos para facilitar su desarrollo y mantenimiento:
+El proyecto se ha organizado en los siguientes módulos para facilitar su desarrollo y mantenimiento:
 
-<img width="617" height="476" alt="image" src="https://github.com/user-attachments/assets/6dc3edad-f1a5-4788-a7d8-5bb543bd93bb" />
+<img width="345" height="559" alt="image" src="https://github.com/user-attachments/assets/bd435e39-c66c-4287-8da7-73736644f0bd" />
 
 
 
-Nota: Esta estructura es una propuesta inicial y podrá modificarse durante el desarrollo.
+
+
 
 # Funcionamiento general del sistema
 El sistema iniciará desde main.go, conectando los diferentes módulos para administrar libros, usuarios, préstamos y devoluciones. Cuando un usuario solicite un préstamo, se verificará que esté registrado y activo, y que el libro se encuentre disponible. Si las condiciones se cumplen, se registrará el préstamo y se actualizará la información en los archivos JSON de la carpeta datos/.
@@ -94,9 +95,13 @@ No se contempla inicialmente el desarrollo de una aplicación móvil independien
 
 # Estado del proyecto
 
-En fase de planificación y diseño.
+**Avance funcional completado y operativo.**
 
-Las funcionalidades descritas representan los objetivos previstos para el desarrollo del sistema y se implementarán progresivamente.
+- [x] Estructura modular por paquetes (`libros`, `usuarios`, `prestamos`, `busqueda`, `reportes`, `almacenamiento`)
+- [x] Implementación de encapsulación, interfaces y manejo de errores en Go
+- [x] Persistencia automática de datos en formato JSON
+- [x] Servicios web HTTP (`GET` y `POST`) operativos y probados
+- [ ] Refinamiento final, validaciones adicionales y documentación de cierre
 
 # Autor
 
