@@ -1,0 +1,40 @@
+### 1. Registrar un nuevo libro
+POST http://localhost:8080/api/libros
+Content-Type: application/json
+
+{
+  "id": "LIB-001",
+  "titulo": "Programación Concurrente en Go",
+  "autor": "Alan Donovan",
+  "categoria": "Tecnología"
+}
+
+### 2. Listar catálogo completo
+GET http://localhost:8080/api/libros
+
+### 3. Buscar libro por texto
+GET http://localhost:8080/api/buscar?q=concurrente
+
+### 4. Registrar un usuario
+POST http://localhost:8080/api/usuarios
+Content-Type: application/json
+
+{
+  "id": "USR-01",
+  "nombre": "Moisés Sandoval",
+  "correo": "moises@ejemplo.com"
+}
+
+### 5. Asignar préstamo
+POST http://localhost:8080/api/prestamos
+Content-Type: application/json
+
+{
+  "id": "PRES-100",
+  "libro_id": "LIB-001",
+  "usuario_id": "USR-01",
+  "dias": 7
+}
+
+### 6. Consultar reporte general
+GET http://localhost:8080/api/reportes
