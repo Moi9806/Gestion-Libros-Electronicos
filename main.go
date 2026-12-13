@@ -124,8 +124,12 @@ func main() {
 		}
 	})
 
-	// Endpoint: Asignar préstamo
+	// Endpoint: Listar (GET) y Asignar (POST) préstamos
 	mux.HandleFunc("/api/prestamos", func(w http.ResponseWriter, r *http.Request) {
+		if r.Method == http.MethodGet {
+			responderJSON(w, http.StatusOK, gPrestamos.ListarTodos())
+			return
+		}
 		if r.Method == http.MethodPost {
 			var req struct {
 				ID        string `json:"id"`
@@ -147,6 +151,31 @@ func main() {
 			_ = repoLibros.Guardar(gLibros.ListarTodos())
 			responderJSON(w, http.StatusCreated, p)
 		}
+	})
+	// Endpoint: Registrar devolución de préstamo
+	mux.HandleFunc("/api/prestamos/devolver", func(w http.ResponseWriter, r *http.Request) {
+		if r.Method != http.MethodPut {
+			responderJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "use el método PUT"})
+			return
+		}
+		var req struct {
+			ID string `json:"id"`
+		}
+		if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
+			responderJSON(w, http.StatusBadRequest, map[string]string{"error": "JSON inválido"})
+			return
+		}
+		if err := gPrestamos.RegistrarDevolucion(req.ID); err != nil {
+			responderJSON(w, http.StatusBadRequest, map[string]string{"error": err.Error()})
+			return
+		}
+		_ = repoLibros.Guardar(gLibros.ListarTodos())
+		_ = repoPrestamos.Guardar(gPrestamos.ListarTodos())
+
+		responderJSON(w, http.StatusOK, map[string]string{
+			"mensaje": "devolución registrada correctamente",
+			"id":      req.ID,
+		})
 	})
 
 	// Endpoint: Reportes estadísticos

@@ -4,14 +4,14 @@
     "titulo": "Programación Concurrente en Go",
     "autor": "Alan Donovan",
     "categoria": "Tecnología",
-    "disponible": false
+    "disponible": true
   },
   {
     "id": "LIB-002",
     "titulo": "Estructuras de Datos",
     "autor": "Mark Allen",
     "categoria": "Informatica",
-    "disponible": false
+    "disponible": true
   },
   {
     "id": "LIB-003",
@@ -25,13 +25,20 @@
     "titulo": "Don Quijote de la Mancha",
     "autor": "Miguel de Cervantes",
     "categoria": "Novela",
-    "disponible": true
+    "disponible": false
   },
   {
     "id": "LIB-005",
     "titulo": "La Odisea",
     "autor": "Homero",
     "categoria": "Clasico",
+    "disponible": true
+  },
+  {
+    "id": "LIB-006",
+    "titulo": "Redes de Computadoras",
+    "autor": "Andrew Tanenbaum",
+    "categoria": "Redes",
     "disponible": true
   }
 ]

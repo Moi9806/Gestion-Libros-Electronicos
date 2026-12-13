@@ -30,8 +30,8 @@ Content-Type: application/json
 
 {
   "id": "PRES-100",
-  "libro_id": "LIB-002",
-  "usuario_id": "USR-02",
+  "libro_id": "LIB-001",
+  "usuario_id": "USR-01",
   "dias": 7
 }
 
@@ -43,7 +43,7 @@ PUT http://localhost:8080/api/prestamos/devolver
 Content-Type: application/json
 
 {
-  "id": "PRES-100"
+  "id": "PRES-101"
 }
 ### 8. Consultar todos los prestamos registrados
 GET http://localhost:8080/api/prestamos
