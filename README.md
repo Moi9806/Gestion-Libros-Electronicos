@@ -5,7 +5,7 @@ Proyecto de la materia PROGRAMACION ORIENTADA A OBJETOS 1-SIN-3A, de la carrera 
 
 El Sistema de Gestión de Libros Electrónicos es un proyecto desarrollado como parte de la carrera de Ingeniería en Software. Su propósito es facilitar la administración de una biblioteca digital mediante herramientas que permitan gestionar libros, usuarios, préstamos y devoluciones.
 
-El sistema será desarrollado utilizando Go (Golang) y contará con servicios web REST para permitir la comunicación e intercambio de información con aplicaciones externas mediante solicitudes HTTP y respuestas en formato JSON.
+El sistema fue desarrollado utilizando Go (Golang) y contará con servicios web REST para permitir la comunicación e intercambio de información con aplicaciones externas mediante solicitudes HTTP y respuestas en formato JSON.
 
 # Objetivo general
 
@@ -81,9 +81,9 @@ El proyecto se ha organizado en los siguientes módulos para facilitar su desarr
 
 
 # Funcionamiento general del sistema
-El sistema iniciará desde main.go, conectando los diferentes módulos para administrar libros, usuarios, préstamos y devoluciones. Cuando un usuario solicite un préstamo, se verificará que esté registrado y activo, y que el libro se encuentre disponible. Si las condiciones se cumplen, se registrará el préstamo y se actualizará la información en los archivos JSON de la carpeta datos/.
+El sistema iniciará desde main.go, conectando los diferentes módulos para administrar libros, usuarios, préstamos y devoluciones. Para acceder a los diferentes servicios, se iniciará el servidor desde la terminal utilizando go run . Cuando un usuario solicite un préstamo, se verificará que esté registrado y activo, y que el libro se encuentre disponible. Si las condiciones se cumplen, se registrará el préstamo y se actualizará la información en los archivos JSON de la carpeta datos/.
 
-Además, el sistema permitirá buscar libros, gestionar usuarios, registrar devoluciones y generar reportes estadísticos. Mediante la carpeta api/, se implementarán servicios web REST para permitir la comunicación con aplicaciones externas utilizando solicitudes HTTP e intercambio de información en formato JSON.
+Además, el sistema permite buscar libros, gestionar usuarios, registrar devoluciones y generar reportes estadísticos. Mediante la carpeta api/, se implementaron servicios web REST para permitir la comunicación con aplicaciones externas utilizando solicitudes HTTP e intercambio de información en formato JSON.
 
 # Alcance del proyecto
 
@@ -95,13 +95,13 @@ No se contempla inicialmente el desarrollo de una aplicación móvil independien
 
 # Estado del proyecto
 
-**Avance funcional completado y operativo.**
+**Completado y operativo.**
 
 - [x] Estructura modular por paquetes (`libros`, `usuarios`, `prestamos`, `busqueda`, `reportes`, `almacenamiento`)
 - [x] Implementación de encapsulación, interfaces y manejo de errores en Go
 - [x] Persistencia automática de datos en formato JSON
 - [x] Servicios web HTTP (`GET` y `POST`) operativos y probados
-- [ ] Refinamiento final, validaciones adicionales y documentación de cierre
+- [x] Refinamiento final, validaciones adicionales y documentación de cierre
 
 # Autor
 
