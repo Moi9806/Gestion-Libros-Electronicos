@@ -4,20 +4,34 @@
     "titulo": "Programación Concurrente en Go",
     "autor": "Alan Donovan",
     "categoria": "Tecnología",
-    "disponible": true
+    "disponible": false
   },
   {
     "id": "LIB-002",
     "titulo": "Estructuras de Datos",
     "autor": "Mark Allen",
-    "categoria": "Inform�tica",
-    "disponible": true
+    "categoria": "Informatica",
+    "disponible": false
   },
   {
     "id": "LIB-003",
-    "titulo": "100 a�os de Soledad",
+    "titulo": "100 anos de Soledad",
     "autor": "Gabriel Garcia Marquez",
     "categoria": "Clasicos",
+    "disponible": false
+  },
+  {
+    "id": "LIB-004",
+    "titulo": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "categoria": "Novela",
+    "disponible": true
+  },
+  {
+    "id": "LIB-005",
+    "titulo": "La Odisea",
+    "autor": "Homero",
+    "categoria": "Clasico",
     "disponible": true
   }
 ]

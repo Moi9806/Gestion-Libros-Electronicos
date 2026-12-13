@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PRES-100",
+    "libro_id": "LIB-001",
+    "usuario_id": "USR-01",
+    "fecha_prestamo": "2026-12-06T21:32:28.2109177-05:00",
+    "fecha_devolucion": "2026-12-13T21:32:28.2109177-05:00",
+    "devuelto": false
+  },
+  {
+    "id": "PRES-100",
+    "libro_id": "LIB-002",
+    "usuario_id": "USR-02",
+    "fecha_prestamo": "2026-12-06T21:58:24.3573235-05:00",
+    "fecha_devolucion": "2026-12-13T21:58:24.3573235-05:00",
+    "devuelto": false
+  },
+  {
+    "id": "PRES-100",
+    "libro_id": "LIB-003",
+    "usuario_id": "USR-03",
+    "fecha_prestamo": "2026-12-06T22:17:37.9922518-05:00",
+    "fecha_devolucion": "2026-12-13T22:17:37.9922518-05:00",
+    "devuelto": false
+  }
+]

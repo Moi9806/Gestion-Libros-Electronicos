@@ -1,0 +1,32 @@
+[
+  {
+    "id": "USR-01",
+    "nombre": "Moisés Sandoval",
+    "correo": "moises@ejemplo.com",
+    "activo": true
+  },
+  {
+    "id": "USR-02",
+    "nombre": "Mario Sandoval",
+    "correo": "mario@ejemplo.com",
+    "activo": true
+  },
+  {
+    "id": "USR-03",
+    "nombre": "Moisés Macias",
+    "correo": "macias@ejemplo.com",
+    "activo": true
+  },
+  {
+    "id": "USR-04",
+    "nombre": "Carlos Perez",
+    "correo": "carlos@ejemplo.com",
+    "activo": true
+  },
+  {
+    "id": "USR-05",
+    "nombre": "Anthony Sandoval",
+    "correo": "anthony@ejemplo.com",
+    "activo": true
+  }
+]
